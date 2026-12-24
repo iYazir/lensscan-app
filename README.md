@@ -9,9 +9,11 @@ App Store: coming soon
 
 - Scans many pages in one go: the camera follows the page edges and captures when you hold steady
 - Crop & Adjust, and Enhance only when you tap it
+- Zoom into any page; mark it with a highlighter or pen, without changing the original photo
 - Recognises Arabic and English text on the phone, offline; best on clear printed pages
 - Searchable and password-protected PDFs, JPEG, PNG
 - Folders, tags, and search inside your pages
+- English and Arabic, with short tips the first time each screen opens
 
 ## Privacy
 
